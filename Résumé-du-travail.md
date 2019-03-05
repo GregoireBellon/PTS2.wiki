@@ -15,3 +15,22 @@
 -Rédaction du DAB : besoins, scénario
 
 ***
+
+
+### 4 février 2019 :
+
+-Création du PERT
+
+***
+
+
+### 1 mars 2019 :
+
+-Édition du rapport suivi 0
+
+***
+
+### 5 mars 2019 :
+
+-Édition du D.A.B 
+-Édition du Gantt
