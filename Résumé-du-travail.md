@@ -12,6 +12,7 @@
 ### 31 janvier 2019 :
 
 -Création du Gantt 
+
 -Rédaction du DAB : besoins, scénario
 
 ***
@@ -33,4 +34,5 @@
 ### 5 mars 2019 :
 
 -Édition du D.A.B : Liste des fonctionnalitées et scénarios
+
 -Édition du Gantt
