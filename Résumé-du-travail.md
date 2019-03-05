@@ -32,5 +32,5 @@
 
 ### 5 mars 2019 :
 
--Édition du D.A.B 
+-Édition du D.A.B : Liste des fonctionnalitées
 -Édition du Gantt
