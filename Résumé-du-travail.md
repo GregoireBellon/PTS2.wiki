@@ -54,3 +54,9 @@
 ### 20 mars 2019 :
 
 -Fin du diaporama
+
+***
+
+### 15 juin 2019 
+
+-Images pièces, cochon, loup, font pendant une partie
